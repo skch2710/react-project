@@ -78,7 +78,7 @@ export const loginLayoutStyles = {
 
   heading: {
     ml: 3.5,
-    fontSize: { md: 26, lg: 38 },
+    fontSize: { sm: 26, md: 32, lg: 38 },
     fontWeight: 900,
     lineHeight: 1,
     letterSpacing: "-1px",
@@ -93,7 +93,7 @@ export const loginLayoutStyles = {
     mt: 1,
     fontWeight: 600,
     color: authColors.tagline,
-    fontSize: { md: 12, lg: 16 },
+    fontSize: { sm: 12, md: 14, lg: 16 },
     lineHeight: 1.2,
   },
 
