@@ -1,29 +1,29 @@
-import { useState } from "react";
 import {
+  Alert,
   Box,
+  Divider,
   IconButton,
   InputAdornment,
   Typography,
-  Divider,
-  Alert,
 } from "@mui/material";
+import { useState } from "react";
 
 import {
+  ArrowForward,
   EmailOutlined,
   LockOutlined,
-  VisibilityOutlined,
-  VisibilityOffOutlined,
-  ArrowForward,
   SecurityOutlined,
+  VisibilityOffOutlined,
+  VisibilityOutlined,
 } from "@mui/icons-material";
 
-import { Formik, Form } from "formik";
+import { Form, Formik } from "formik";
 
-import { loginFormStyles as styles } from "./styles";
-import FormikTextField from "../../../components/form/FormikTextField";
-import FormikCheckBox from "../../../components/checkbox/FormikCheckBox";
 import Button from "../../../components/button/Button";
+import FormikCheckBox from "../../../components/checkbox/FormikCheckBox";
+import FormikTextField from "../../../components/form/FormikTextField";
 import { initialValues, validationSchema } from "../helper";
+import { loginFormStyles as styles } from "./styles";
 
 const LoginForm = ({ onLogin, onForgotPassword, onSSO }) => {
   const [showPassword, setShowPassword] = useState(false);
@@ -48,9 +48,7 @@ const LoginForm = ({ onLogin, onForgotPassword, onSSO }) => {
             {/* Welcome Section */}
             <Box sx={styles.header}>
               <Typography sx={styles.welcome}>WELCOME BACK</Typography>
-
               <Typography sx={styles.title}>Sign in to your account</Typography>
-
               <Typography sx={styles.subtitle}>
                 Access your HR portal and stay connected.
               </Typography>
@@ -129,7 +127,6 @@ const LoginForm = ({ onLogin, onForgotPassword, onSSO }) => {
                   sx={styles.checkbox}
                 />
               </Box>
-
               <Typography
                 component="button"
                 type="button"
@@ -149,16 +146,13 @@ const LoginForm = ({ onLogin, onForgotPassword, onSSO }) => {
               sx={styles.loginButton}
             >
               {isSubmitting ? "Signing in..." : "Sign in"}
-
               {!isSubmitting && <ArrowForward sx={{ ml: 1 }} />}
             </Button>
 
             {/* Divider */}
             <Box sx={styles.divider}>
               <Divider sx={{ flex: 1 }} />
-
               <Typography sx={styles.dividerText}>OR CONTINUE WITH</Typography>
-
               <Divider sx={{ flex: 1 }} />
             </Box>
 
