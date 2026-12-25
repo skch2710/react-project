@@ -1,3 +1,7 @@
+import theme from "../../../theme/theme.jsx";
+
+const authColors = theme.colors.auth;
+
 export const loginFormStyles = {
   root: {
     display: "flex",
@@ -11,21 +15,21 @@ export const loginFormStyles = {
   },
 
   welcome: {
-    color: "#12AFC0",
+    color: authColors.accent,
     fontSize: 14,
     fontWeight: 750,
     letterSpacing: 4,
   },
 
   title: {
-    color: "#153B72",
+    color: authColors.primary,
     fontSize: { xs: 26, sm: 32 },
     fontWeight: 800,
     letterSpacing: "-0.8px",
   },
 
   subtitle: {
-    color: "#64748B",
+    color: authColors.textSecondary,
     fontSize: 15,
     mt: 1.5,
     fontWeight: 600,
@@ -35,6 +39,10 @@ export const loginFormStyles = {
     "& input::-ms-reveal, & input::-ms-clear": {
       display: "none",
     },
+  },
+
+  fieldIcon: {
+    color: authColors.textSecondary,
   },
 
   options: {
@@ -47,17 +55,16 @@ export const loginFormStyles = {
   },
 
   rememberMe: {
-    ml: 0,
     "& .MuiFormControlLabel-label": {
       fontSize: 14,
-      color: "#153B72",
+      color: authColors.primary,
     },
   },
 
   checkbox: {
-    color: "#AAB8C9",
+    color: authColors.checkbox,
     "&.Mui-checked": {
-      color: "#153B72",
+      color: authColors.primary,
     },
   },
 
@@ -65,7 +72,7 @@ export const loginFormStyles = {
     border: 0,
     background: "transparent",
     padding: 0,
-    color: "#12AFC0",
+    color: authColors.accent,
     fontSize: 14,
     fontWeight: 600,
     cursor: "pointer",
@@ -78,12 +85,12 @@ export const loginFormStyles = {
   loginButton: {
     minHeight: 42,
     borderRadius: 2,
-    backgroundColor: "#153B72",
+    backgroundColor: authColors.primary,
     fontSize: 14,
     fontWeight: 600,
     textTransform: "none",
     "&:hover": {
-      backgroundColor: "#102F5B",
+      backgroundColor: authColors.primaryHover,
     },
   },
 
@@ -95,7 +102,7 @@ export const loginFormStyles = {
   },
 
   dividerText: {
-    color: "#64748B",
+    color: authColors.textSecondary,
     fontSize: 12,
     fontWeight: 700,
     letterSpacing: 1,
@@ -117,14 +124,14 @@ export const loginFormStyles = {
   ssoButton: {
     minHeight: 42,
     borderRadius: 2,
-    borderColor: "#153B72",
-    color: "#153B72",
+    borderColor: authColors.primary,
+    color: authColors.primary,
     fontSize: 14,
     fontWeight: 600,
     textTransform: "none",
     "&:hover": {
-      borderColor: "#12AFC0",
-      backgroundColor: "#F0FAFB",
+      borderColor: authColors.accent,
+      backgroundColor: authColors.hoverSurface,
     },
   },
 };

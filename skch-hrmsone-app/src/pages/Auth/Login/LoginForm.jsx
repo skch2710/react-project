@@ -18,24 +18,12 @@ import {
 } from "@mui/icons-material";
 
 import { Formik, Form } from "formik";
-import * as Yup from "yup";
 
 import { loginFormStyles as styles } from "./styles";
 import FormikTextField from "../../../components/form/FormikTextField";
 import FormikCheckBox from "../../../components/checkbox/FormikCheckBox";
 import Button from "../../../components/button/Button";
-
-const initialValues = {
-  username: "",
-  password: "",
-  rememberMe: false,
-};
-
-const validationSchema = Yup.object({
-  username: Yup.string().trim().required("Email Address is required"),
-
-  password: Yup.string().required("Password is required"),
-});
+import { initialValues, validationSchema } from "../helper";
 
 const LoginForm = ({ onLogin, onForgotPassword, onSSO }) => {
   const [showPassword, setShowPassword] = useState(false);
@@ -83,7 +71,7 @@ const LoginForm = ({ onLogin, onForgotPassword, onSSO }) => {
                 input: {
                   startAdornment: (
                     <InputAdornment position="start">
-                      <EmailOutlined sx={{ color: "#64748B" }} />
+                      <EmailOutlined sx={styles.fieldIcon} />
                     </InputAdornment>
                   ),
                 },
@@ -104,7 +92,7 @@ const LoginForm = ({ onLogin, onForgotPassword, onSSO }) => {
                 input: {
                   startAdornment: (
                     <InputAdornment position="start">
-                      <LockOutlined sx={{ color: "#64748B" }} />
+                      <LockOutlined sx={styles.fieldIcon} />
                     </InputAdornment>
                   ),
                   endAdornment: (

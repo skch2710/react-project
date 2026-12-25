@@ -1,9 +1,13 @@
+import theme from "../../../theme/theme.jsx";
+
+const authColors = theme.colors.auth;
+
 export const loginLayoutStyles = {
   root: {
     height: "100dvh",
     display: "flex",
     flexDirection: "column",
-    backgroundColor: "#FFFFFF",
+    backgroundColor: authColors.canvas,
     overflow: "hidden",
     "@media (max-width: 600px)": {
       height: "auto",
@@ -39,7 +43,7 @@ export const loginLayoutStyles = {
     minWidth: 0,
     display: "flex",
     flexDirection: "column",
-    background: "linear-gradient(145deg, #EAF4FF 0%, #D7E9FF 100%)",
+    background: `linear-gradient(145deg, ${authColors.panelStart} 0%, ${authColors.panelEnd} 100%)`,
     padding: { xs: 2, md: 4, lg: "16px 36px 0" },
     overflow: "hidden",
 
@@ -78,9 +82,9 @@ export const loginLayoutStyles = {
     fontWeight: 900,
     lineHeight: 1,
     letterSpacing: "-1px",
-    color: "#153B72",
+    color: authColors.primary,
     "& span": {
-      color: "#12AFC0",
+      color: authColors.accent,
     },
   },
 
@@ -88,7 +92,7 @@ export const loginLayoutStyles = {
     ml: 3.5,
     mt: 1,
     fontWeight: 600,
-    color: "#536781",
+    color: authColors.tagline,
     fontSize: { md: 12, lg: 16 },
     lineHeight: 1.2,
   },
@@ -97,7 +101,7 @@ export const loginLayoutStyles = {
     width: 65,
     height: 6,
     borderRadius: 5,
-    backgroundColor: "#12AFC0",
+    backgroundColor: authColors.accent,
     mt: 2,
     ml: 3.5,
     flexShrink: 0,
@@ -145,11 +149,11 @@ export const loginLayoutStyles = {
     justifyContent: "center",
     flexShrink: 0,
     paddingX: { xs: 2, md: 4 },
-    backgroundColor: "#EDF5FF",
+    backgroundColor: authColors.footerBackground,
   },
 
   footerText: {
     fontSize: 12,
-    color: "#60748D",
+    color: authColors.footerText,
   },
 };

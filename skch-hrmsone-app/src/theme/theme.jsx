@@ -11,6 +11,20 @@ const theme = createTheme({
     },
   },
   colors: {
+    auth: {
+      canvas: "#FFFFFF",
+      primary: "#153B72",
+      primaryHover: "#102F5B",
+      accent: "#12AFC0",
+      textSecondary: "#64748B",
+      tagline: "#536781",
+      checkbox: "#AAB8C9",
+      hoverSurface: "#F0FAFB",
+      panelStart: "#EAF4FF",
+      panelEnd: "#D7E9FF",
+      footerBackground: "#EDF5FF",
+      footerText: "#60748D",
+    },
     blue: {
       dark: "#053C6A",
       btnBgm: "#053C6A",
