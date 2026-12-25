@@ -11,3 +11,7 @@ body,
 #root {
   font-family: "Poppins_Regular", sans-serif;
 }
+
+body {
+  margin: 0;
+}

@@ -6,25 +6,12 @@ import { Accordion } from "@mui/material";
 import AccordionExpand from "./components/accordionexpand/AccordionExpand";
 import SettingsIcon from "./components/svgicon/icons/SettingsIcon";
 import SvgIcon from "./components/svgicon/SvgIcon";
+import Login from "./pages/Auth/Login/Login";
 
 const App = () => {
-  const notificationCount = 120;
-
-  const handleNotificationClick = () => {
-    console.log("Notification clicked");
-  };
   return (
     <div>
-      <AccordionExpand summary="Accordion Summary">
-        <p>Accordion Details</p>
-      </AccordionExpand>
-
-      <SvgIcon
-        Icon={SettingsIcon}
-        tooltip="Settings"
-        onClick={() => console.log("Settings clicked")}
-        disabled={false}
-      />
+      <Login />
     </div>
   );
 };
